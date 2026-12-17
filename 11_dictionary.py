@@ -1,4 +1,4 @@
-# DICTIONARY IN PYTHON
+s# DICTIONARY IN PYTHON
 # It is collection of key-value pairs
 # syntax: dict_name = {key1: value1 , key2 : values2 , ...}
 # cannot have two items with same key.
